@@ -1,0 +1,23 @@
+Package helps us in segregation of java files properly
+whenever we create a JAVA file, it should be within a package
+
+First we need to create a package, then we need to create a JAVA file
+
+Whenever we create a package, naming convention should be camelCase
+
+Package name should not contain any whitespaces in between
+Package name should be unique
+
+Camel Case: first letter of the first word should be a small letter, then the first letter
+of subsequent words should be a capital letter
+
+Ex: javaisaLearningplatform
+    javaIsALearningPlatform
+
+Then when we create a JAVA class file, naming convention should be pascal case
+
+Pascal Case: First letter of Every should be capital letter
+
+Ex: javaisaLearningplatform
+    JavaIsALearningPlatform
+

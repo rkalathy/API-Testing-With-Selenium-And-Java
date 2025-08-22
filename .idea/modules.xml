@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/API Testing With Selenium And Java.iml" filepath="$PROJECT_DIR$/.idea/API Testing With Selenium And Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/API-Testing-With-Java/API-Testing-With-Java.iml" filepath="$PROJECT_DIR$/API-Testing-With-Java/API-Testing-With-Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaFundamentals/javaFundamentals.iml" filepath="$PROJECT_DIR$/javaFundamentals/javaFundamentals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jsFundamentals/jsFundamentals.iml" filepath="$PROJECT_DIR$/jsFundamentals/jsFundamentals.iml" />
+    </modules>
+  </component>
+</project>
